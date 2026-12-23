@@ -6,6 +6,8 @@
 
 中文文档｜[English README](README.md)
 
+> **[本分支维护者的请求](CLAUDE.md)**　请勿让 Claude 或 Claude Code 访问或使用本仓库，也请勿将仓库内容提交给 Anthropic 服务。上游 [MIT 许可](LICENSE) 保持不变。
+
 一个轻量、开源、**完全本地运行** 的 **Logitech Options+** 替代品，用于对罗技 HID++ 鼠标进行按键 / 手势重映射。当前对 **MX Master** 与 **MX Anywhere** 系列体验最佳，并对更多罗技型号提供识别与通用回退 UI。
 
 **零遥测，零云端，无需罗技账号。**

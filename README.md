@@ -6,6 +6,8 @@
 
 English | [中文文档](README_CN.md)
 
+> **[No Claude](CLAUDE.md)** · The maintainer of this fork asks that you keep its contents out of Claude, Claude Code and other Anthropic services. The upstream [MIT license](LICENSE) remains unchanged.
+
 A lightweight, open-source, fully local alternative to **Logitech Options+** for
 remapping Logitech HID++ mice. The current best experience is on the **MX Master**
 and **MX Anywhere** families, with detection and fallback UI support for additional
